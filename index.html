@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harmony Innovation Hub | Lagos & Abuja Tech Ecosystem</title>
+  <meta
+    name="description"
+    content="Harmony Innovation Hub is Nigeria's premier startup incubator, co-working campus, and digital talent accelerator in Lagos and Abuja."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#060B19',
+              card: '#0D1528',
+              emerald: '#10B981',
+              amber: '#F59E0B',
+              cyan: '#06B6D4',
+            },
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-emerald-500 selection:text-white">
+
+  <!-- ================= NAVBAR ================= -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-brand-dark/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-white-400 to-white-600 flex items-center justify-center shadow-lg shadow-emerald-500/25 group-hover:scale-105 transition-transform">
+            <img src="logo.png" alt="">
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-xl tracking-tight text-white block leading-none">
+              HARMONY
+            </span>
+            <span class="text-[11px] font-semibold tracking-[0.22em] text-emerald-400 uppercase block mt-0.5">
+              Innovation Hub
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+          <a href="#about" class="hover:text-emerald-400 transition-colors">Ecosystem</a>
+          <a href="#startups" class="hover:text-emerald-400 transition-colors">Our Startups</a>
+          <a href="#programs" class="hover:text-emerald-400 transition-colors">Programmes</a>
+          <a href="#locations" class="hover:text-emerald-400 transition-colors">Lagos & Abuja</a>
+          <a href="#contact" class="hover:text-emerald-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop Actions -->
+        <div class="hidden md:flex items-center gap-3">
+          <a
+            href="#startups"
+            class="px-4 py-2.5 text-sm font-semibold text-white/90 hover:text-white border border-white/15 hover:border-white/30 rounded-xl transition-all"
+          >
+            Explore Portfolio
+          </a>
+          <a
+            href="#contact"
+            class="px-5 py-2.5 text-sm font-semibold text-slate-950 bg-emerald-400 hover:bg-emerald-300 rounded-xl shadow-lg shadow-emerald-500/20 transition-all"
+          >
+            Book a Tour
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-btn"
+          aria-label="Toggle Menu"
+          class="md:hidden p-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
+        >
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-dark border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
+      <a href="#about" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5 font-medium">Ecosystem</a>
+      <a href="#startups" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5 font-medium">Our Startups</a>
+      <a href="#programs" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5 font-medium">Programmes</a>
+      <a href="#locations" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5 font-medium">Lagos & Abuja</a>
+      <a href="#contact" class="block px-4 py-2.5 rounded-lg text-slate-200 hover:bg-white/5 font-medium">Contact</a>
+      <div class="pt-3 flex flex-col gap-2.5">
+        <a href="#startups" class="w-full text-center py-2.5 rounded-xl border border-white/15 text-white font-semibold text-sm">
+          Explore Portfolio
+        </a>
+        <a href="#contact" class="w-full text-center py-2.5 rounded-xl bg-emerald-400 text-slate-950 font-semibold text-sm">
+          Book a Campus Tour
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-brand-dark text-white overflow-hidden">
+    <!-- Background Decorative Glows & Grid -->
+    <div class="absolute inset-0 hero-grid opacity-30 pointer-events-none"></div>
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute top-1/2 -right-24 w-96 h-96 bg-amber-500/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm font-medium text-emerald-300">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Dual-City Tech Ecosystem • Lagos & Abuja, Nigeria
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.1] tracking-tight">
+            Where Bold African Founders Build
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300">
+              Global Ventures.
+            </span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Harmony Innovation Hub bridges Nigeria’s commercial nerve center in <strong class="text-white">Lagos</strong> with the policy and enterprise capital in <strong class="text-white">Abuja</strong>—providing venture incubation, high-speed workspace, and investor access under one roof.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a
+              href="#contact"
+              class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-bold text-sm sm:text-base shadow-xl shadow-emerald-500/20 transition-all"
+            >
+              Join the Hub
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a
+              href="#startups"
+              class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-semibold text-sm sm:text-base transition-all"
+            >
+              <i data-lucide="layout" class="w-4 h-4 text-emerald-400"></i>
+              Preview Startup Sites
+            </a>
+          </div>
+
+          <!-- Key Metrics -->
+          <div class="grid grid-cols-3 gap-4 sm:gap-8 pt-6 border-t border-white/10 max-w-xl">
+            <div>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-white">65+</p>
+              <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Portfolio Startups</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-emerald-400">Million +</p>
+              <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Seed Capital Raised</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-2xl sm:text-3xl text-amber-400">2 Cities</p>
+              <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Lagos & Abuja</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl bg-gradient-to-b from-white/10 to-white/[0.03] p-6 sm:p-7 border border-white/15 backdrop-blur-xl shadow-2xl">
+            <div class="flex items-center justify-between pb-5 border-b border-white/10">
+              <div>
+                <span class="text-xs uppercase tracking-widest text-emerald-400 font-semibold">Live Campus Status</span>
+                <h2 class="font-display font-bold text-lg text-white mt-0.5">Harmony Dual-Hub Network</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                24/7 Power & Fiber
+              </span>
+            </div>
+
+            <!-- Lagos Card -->
+            <div class="mt-5 p-4 rounded-2xl bg-slate-900/80 border border-white/10 hover:border-emerald-400/40 transition-colors">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="building-2" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-display font-bold text-white text-base">Lagos Flagship Campus</h3>
+                    <p class="text-xs text-slate-400"> Lagos Island and Mainland</p>
+                  </div>
+                </div>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-emerald-400/10 text-emerald-300">
+                  Commercial HQ
+                </span>
+              </div>
+              <div class="mt-3 flex items-center gap-4 text-xs text-slate-300">
+                <span class="flex items-center gap-1"><i data-lucide="wifi" class="w-3.5 h-3.5 text-emerald-400"></i> 1Gbps Dedicated</span>
+              </div>
+            </div>
+
+            <!-- Abuja Card -->
+            <div class="mt-4 p-4 rounded-2xl bg-slate-900/80 border border-white/10 hover:border-amber-400/40 transition-colors">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                    <i data-lucide="landmark" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-display font-bold text-white text-base">Abuja Policy & GovTech Hub</h3>
+                    <p class="text-xs text-slate-400">Abuja Metropolitan</p>
+                  </div>
+                </div>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-amber-400/10 text-amber-300">
+                  Capital Campus
+                </span>
+              </div>
+              <div class="mt-3 flex items-center gap-4 text-xs text-slate-300">
+                <span class="flex items-center gap-1"><i data-lucide="shield-check" class="w-3.5 h-3.5 text-amber-400"></i> Policy Labs</span>
+              </div>
+            </div>
+
+            <!-- Bottom Banner -->
+            <div class="mt-5 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+              <span>One membership unlocks both campuses</span>
+              <a href="#contact" class="text-emerald-400 font-semibold hover:underline flex items-center gap-1">
+                Apply now <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ECOSYSTEM PILLARS ================= -->
+  <section id="about" class="py-20 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600">Why Harmony Innovation Hub</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2">
+          Built to Eliminate Infrastructure Friction for Nigerian Innovators
+        </h2>
+        <p class="text-slate-600 mt-4 text-base sm:text-lg">
+          Inspired by world-class innovation districts, we combine reliable power, high-speed connectivity, venture mentorship, and enterprise partnerships across Lagos and Abuja.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 mt-12">
+        <!-- Pillar 1 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center mb-5">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-slate-900">Uninterrupted Solar + Grid Power</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+            Hybrid solar arrays, industrial inverters, and backup generators ensure zero downtime for engineering sprints and client demos.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-cyan-500/10 text-cyan-600 flex items-center justify-center mb-5">
+            <i data-lucide="globe" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-slate-900">Dual-ISP Enterprise Fiber</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+            Redundant symmetrical fiber-optic internet with automatic failover keeps remote teams, cloud deployments, and video calls seamless.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center mb-5">
+            <i data-lucide="trending-up" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-slate-900">Venture Studio & Demo Days</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+            Quarterly pitch showcases connecting early-stage founders directly with local angel syndicates, VCs, and institutional grant partners.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-600 flex items-center justify-center mb-5">
+            <i data-lucide="code-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-slate-900">Harmony Tech Academy</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+            Intensive cohorts in Full-Stack Engineering, Product Design, AI/Data Science, and Cybersecurity feeding vetted talent into startups.
+          </p>
+        </div>
+
+        <!-- Pillar 5 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-rose-500/10 text-rose-600 flex items-center justify-center mb-5">
+            <i data-lucide="briefcase" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-slate-900">Legal, IP & Regulatory Desk</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+            Dedicated Abuja regulatory advisory and CAC/trademark support for Fintech, HealthTech, PropTech, and GovTech startups.
+          </p>
+        </div>
+
+        <!-- Pillar 6 -->
+        <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-emerald-500/40 hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-teal-500/10 text-teal-600 flex items-center justify-center mb-5">
+            <i data-lucide="map-pin" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-slate-900">Lagos–Abuja Founder Mobility</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mt-2.5">
+            Flying between Lagos and Abuja for meetings? Your Harmony pass gives instant desk and boardroom access in both cities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STARTUP PORTFOLIO & LANDING PAGE PREVIEWS ================= -->
+  <section id="startups" class="py-20 lg:py-28 bg-slate-950 text-white relative overflow-hidden">
+    <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-emerald-500/40 to-transparent"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header & Filter Tabs -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-emerald-400">Venture Showcase</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">
+            Startups Built & Scaled at Harmony
+          </h2>
+          <p class="text-slate-400 mt-3 max-w-2xl text-sm sm:text-base">
+            Explore live landing-page previews of our flagship portfolio companies across Lagos and Abuja. Click <strong class="text-white">Live Preview</strong> on any card to inspect the landing page or visit their live website directly.
+          </p>
+        </div>
+
+        <!-- Location Filter Buttons -->
+        <div class="inline-flex p-1.5 rounded-xl bg-white/5 border border-white/10 self-start">
+          <button
+            data-filter="all"
+            class="filter-btn active px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-emerald-400 text-slate-950 transition-all"
+          >
+            All Startups (5)
+          </button>
+          <button
+            data-filter="Lagos"
+            class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition-all"
+          >
+            Lagos Hub
+          </button>
+          <button
+            data-filter="Abuja"
+            class="filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition-all"
+          >
+            Abuja Hub
+          </button>
+        </div>
+      </div>
+
+      <!-- 5 Startup Cards Grid -->
+      <div id="startup-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- CARD 1: AIQ.ng -->
+        <article
+          data-city="Lagos"
+          class="startup-card group rounded-3xl bg-brand-card border border-white/10 hover:border-cyan-400/50 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 shadow-2xl"
+        >
+          <!-- Mini Browser Window Preview -->
+          <div class="bg-slate-900 border-b border-white/10">
+            <!-- Browser Chrome Bar -->
+            <div class="px-4 py-2.5 flex items-center justify-between border-b border-white/10 bg-slate-950/70">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+              </div>
+              <a
+                href="https://aiq.ng"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-[11px] text-slate-300 hover:text-cyan-300 font-mono truncate max-w-[180px] transition-colors"
+              >
+                https://aiq.ng
+              </a>
+              <span class="text-[10px] font-semibold text-cyan-400">LIVE</span>
+            </div>
+
+            <!-- Landing Page Mini UI -->
+            <div class="p-5 bg-gradient-to-br from-[#061826] via-[#0B2838] to-[#081326] h-56 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between">
+                <span class="font-display font-extrabold text-sm text-white flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-cyan-400 inline-block"></span> AIQ.ng
+                </span>
+                <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-cyan-400 text-slate-950 font-bold">Explore AI</span>
+              </div>
+
+              <div class="my-auto">
+                <span class="text-[10px] uppercase tracking-wider text-cyan-300 font-semibold">Enterprise AI & Automation</span>
+                <h4 class="font-display font-extrabold text-lg text-white leading-snug mt-1">
+                  Intelligent AI Workflows for Modern African Enterprises.
+                </h4>
+                <p class="text-[11px] text-slate-300 mt-1.5 line-clamp-2">
+                  Deploy custom AI assistants, predictive analytics, and automated customer operations tailored for Nigerian businesses.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 pt-2 border-t border-white/10 text-[10px]">
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Latency</span>
+                  <span class="text-white font-bold">< 120ms</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Workflows</span>
+                  <span class="text-cyan-300 font-bold">Automated</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Models</span>
+                  <span class="text-white font-bold">Custom LLM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Details -->
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-cyan-500/15 text-cyan-300">
+                  Artificial Intelligence
+                </span>
+                <span class="text-xs text-slate-400 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-cyan-400"></i> Lagos Hub
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">AIQ</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                Applied artificial intelligence studio building intelligent automation, data intelligence, and localized AI tools for African organizations.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+              <a
+                href="https://aiq.ng"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-cyan-300 hover:underline flex items-center gap-1"
+              >
+                Visit aiq.ng <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+              <button
+                onclick="openPreviewModal('aiq')"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-slate-950 font-bold text-xs transition-colors"
+              >
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                Live Preview
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2: HouseAfrica.io -->
+        <article
+          data-city="Lagos"
+          class="startup-card group rounded-3xl bg-brand-card border border-white/10 hover:border-emerald-400/50 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 shadow-2xl"
+        >
+          <!-- Mini Browser Window Preview -->
+          <div class="bg-slate-900 border-b border-white/10">
+            <div class="px-4 py-2.5 flex items-center justify-between border-b border-white/10 bg-slate-950/70">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+              </div>
+              <a
+                href="https://houseafrica.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-[11px] text-slate-300 hover:text-emerald-300 font-mono truncate max-w-[180px] transition-colors"
+              >
+                https://houseafrica.io
+              </a>
+              <span class="text-[10px] font-semibold text-emerald-400">LIVE</span>
+            </div>
+
+            <!-- Landing Page Mini UI -->
+            <div class="p-5 bg-gradient-to-br from-[#06241B] via-[#0B3B2E] to-[#081C24] h-56 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between">
+                <span class="font-display font-extrabold text-sm text-white flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-emerald-400 inline-block"></span> HouseAfrica
+                </span>
+                <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-emerald-400 text-slate-950 font-bold">Verify Title</span>
+              </div>
+
+              <div class="my-auto">
+                <span class="text-[10px] uppercase tracking-wider text-emerald-300 font-semibold">Blockchain PropTech & Mortgages</span>
+                <h4 class="font-display font-extrabold text-lg text-white leading-snug mt-1">
+                  Transparent Property Verification & Digital Mortgages.
+                </h4>
+                <p class="text-[11px] text-slate-300 mt-1.5 line-clamp-2">
+                  Eliminating real estate fraud with blockchain-backed land titles, estate registries, and instant mortgage financing.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 pt-2 border-t border-white/10 text-[10px]">
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Properties</span>
+                  <span class="text-white font-bold">120k+ Listed</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Security</span>
+                  <span class="text-emerald-300 font-bold">On-Chain ID</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Partners</span>
+                  <span class="text-white font-bold">45+ Banks</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Details -->
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-emerald-500/15 text-emerald-300">
+                  PropTech & FinTech
+                </span>
+                <span class="text-xs text-slate-400 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-400"></i> Lagos Hub
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">HouseAfrica</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                PropTech infrastructure enabling buyers, developers, and mortgage banks to verify property authenticity and value real estate digitally.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+              <a
+                href="https://houseafrica.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-emerald-300 hover:underline flex items-center gap-1"
+              >
+                Visit houseafrica.io <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+              <button
+                onclick="openPreviewModal('houseafrica')"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-bold text-xs transition-colors"
+              >
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                Live Preview
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3: Sytemap.com -->
+        <article
+          data-city="Abuja"
+          class="startup-card group rounded-3xl bg-brand-card border border-white/10 hover:border-amber-400/50 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 shadow-2xl"
+        >
+          <!-- Mini Browser Window Preview -->
+          <div class="bg-slate-900 border-b border-white/10">
+            <div class="px-4 py-2.5 flex items-center justify-between border-b border-white/10 bg-slate-950/70">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+              </div>
+              <a
+                href="https://sytemap.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-[11px] text-slate-300 hover:text-amber-300 font-mono truncate max-w-[180px] transition-colors"
+              >
+                https://sytemap.com
+              </a>
+              <span class="text-[10px] font-semibold text-amber-400">LIVE</span>
+            </div>
+
+            <!-- Landing Page Mini UI -->
+            <div class="p-5 bg-gradient-to-br from-[#231906] via-[#3A280B] to-[#1A1308] h-56 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between">
+                <span class="font-display font-extrabold text-sm text-white flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-amber-400 inline-block"></span> Sytemap
+                </span>
+                <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 font-bold">Explore Estates</span>
+              </div>
+
+              <div class="my-auto">
+                <span class="text-[10px] uppercase tracking-wider text-amber-300 font-semibold">Digital Estate Mapping & Land Sales</span>
+                <h4 class="font-display font-extrabold text-lg text-white leading-snug mt-1">
+                  Inspect, Map & Buy Verified Land Plots Anywhere.
+                </h4>
+                <p class="text-[11px] text-slate-300 mt-1.5 line-clamp-2">
+                  Interactive satellite plot maps, real-time allocation tracking, and transparent land acquisition for diaspora & local buyers.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 pt-2 border-t border-white/10 text-[10px]">
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Estates Mapped</span>
+                  <span class="text-white font-bold">250+ Sites</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Allocation</span>
+                  <span class="text-amber-300 font-bold">Instant GPS</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Coverage</span>
+                  <span class="text-white font-bold">Abuja & Lagos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Details -->
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-amber-500/15 text-amber-300">
+                  Geospatial & Real Estate
+                </span>
+                <span class="text-xs text-slate-400 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400"></i> Abuja Hub
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">Sytemap</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                Interactive digital estate mapping platform allowing real estate developers and buyers to visualize, select, and secure verified land plots online.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+              <a
+                href="https://sytemap.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-amber-300 hover:underline flex items-center gap-1"
+              >
+                Visit sytemap.com <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+              <button
+                onclick="openPreviewModal('sytemap')"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs transition-colors"
+              >
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                Live Preview
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4: RuralFarmersHub.com -->
+        <article
+          data-city="Abuja"
+          class="startup-card group rounded-3xl bg-brand-card border border-white/10 hover:border-lime-400/50 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 shadow-2xl"
+        >
+          <!-- Mini Browser Window Preview -->
+          <div class="bg-slate-900 border-b border-white/10">
+            <div class="px-4 py-2.5 flex items-center justify-between border-b border-white/10 bg-slate-950/70">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+              </div>
+              <a
+                href="https://ruralfarmershub.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-[11px] text-slate-300 hover:text-lime-300 font-mono truncate max-w-[180px] transition-colors"
+              >
+                ruralfarmershub.com
+              </a>
+              <span class="text-[10px] font-semibold text-lime-400">LIVE</span>
+            </div>
+
+            <!-- Landing Page Mini UI -->
+            <div class="p-5 bg-gradient-to-br from-[#122607] via-[#1E3B0E] to-[#0E1E0B] h-56 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between">
+                <span class="font-display font-extrabold text-sm text-white flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-lime-400 inline-block"></span> Rural Farmers Hub
+                </span>
+                <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-lime-400 text-slate-950 font-bold">Precision Ag</span>
+              </div>
+
+              <div class="my-auto">
+                <span class="text-[10px] uppercase tracking-wider text-lime-300 font-semibold">Satellite Crop Intelligence</span>
+                <h4 class="font-display font-extrabold text-lg text-white leading-snug mt-1">
+                  Boosting Smallholder Yields with Remote Sensing.
+                </h4>
+                <p class="text-[11px] text-slate-300 mt-1.5 line-clamp-2">
+                  Delivering personalized soil, weather, and crop health advisories to rural farmers via SMS, USSD, and field agents.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 pt-2 border-t border-white/10 text-[10px]">
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Farmers</span>
+                  <span class="text-white font-bold">180k+ Reached</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Yield Gain</span>
+                  <span class="text-lime-300 font-bold">+38% Avg</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Channels</span>
+                  <span class="text-white font-bold">SMS & Satellite</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Details -->
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-lime-500/15 text-lime-300">
+                  AgriTech & Climate
+                </span>
+                <span class="text-xs text-slate-400 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-lime-400"></i> Abuja Hub
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">Rural Farmers Hub</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                Precision agriculture platform using satellite remote sensing and localized extension advisory to increase crop yields and climate resilience.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+              <a
+                href="https://ruralfarmershub.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-lime-300 hover:underline flex items-center gap-1"
+              >
+                Visit ruralfarmershub.com <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+              <button
+                onclick="openPreviewModal('ruralfarmershub')"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-lime-400 hover:bg-lime-300 text-slate-950 font-bold text-xs transition-colors"
+              >
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                Live Preview
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5: AmanHMO.com -->
+        <article
+          data-city="Abuja"
+          class="startup-card group rounded-3xl bg-brand-card border border-white/10 hover:border-rose-400/50 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 shadow-2xl"
+        >
+          <!-- Mini Browser Window Preview -->
+          <div class="bg-slate-900 border-b border-white/10">
+            <div class="px-4 py-2.5 flex items-center justify-between border-b border-white/10 bg-slate-950/70">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+              </div>
+              <a
+                href="https://amanhmo.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-3 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-[11px] text-slate-300 hover:text-rose-300 font-mono truncate max-w-[180px] transition-colors"
+              >
+                https://amanhmo.com
+              </a>
+              <span class="text-[10px] font-semibold text-rose-400">LIVE</span>
+            </div>
+
+            <!-- Landing Page Mini UI -->
+            <div class="p-5 bg-gradient-to-br from-[#260916] via-[#3A1023] to-[#1A0B1B] h-56 flex flex-col justify-between relative overflow-hidden">
+              <div class="flex items-center justify-between">
+                <span class="font-display font-extrabold text-sm text-white flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-rose-400 inline-block"></span> Aman HMO
+                </span>
+                <span class="text-[10px] px-2.5 py-0.5 rounded-full bg-rose-400 text-slate-950 font-bold">Get Covered</span>
+              </div>
+
+              <div class="my-auto">
+                <span class="text-[10px] uppercase tracking-wider text-rose-300 font-semibold">Digital Health Insurance</span>
+                <h4 class="font-display font-extrabold text-lg text-white leading-snug mt-1">
+                  Accessible, Quality Healthcare Coverage Across Nigeria.
+                </h4>
+                <p class="text-[11px] text-slate-300 mt-1.5 line-clamp-2">
+                  Seamless HMO enrollment, instant hospital authorization codes, and nationwide partner clinic access for families & teams.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 pt-2 border-t border-white/10 text-[10px]">
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Hospitals</span>
+                  <span class="text-white font-bold">1,200+ Network</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Approvals</span>
+                  <span class="text-rose-300 font-bold">Fast Digital</span>
+                </div>
+                <div class="bg-white/5 rounded-lg p-1.5">
+                  <span class="text-slate-400 block">Support</span>
+                  <span class="text-white font-bold">24/7 Care</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Details -->
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-rose-500/15 text-rose-300">
+                  HealthTech & InsurTech
+                </span>
+                <span class="text-xs text-slate-400 flex items-center gap-1">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-rose-400"></i> Abuja Hub
+                </span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white">Aman HMO</h3>
+              <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                Technology-driven Health Maintenance Organization delivering affordable health insurance plans and fast digital care management nationwide.
+              </p>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-2">
+              <a
+                href="https://amanhmo.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-xs font-semibold text-rose-300 hover:underline flex items-center gap-1"
+              >
+                Visit amanhmo.com <i data-lucide="external-link" class="w-3 h-3"></i>
+              </a>
+              <button
+                onclick="openPreviewModal('amanhmo')"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-rose-400 hover:bg-rose-300 text-slate-950 font-bold text-xs transition-colors"
+              >
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                Live Preview
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROGRAMMES & MEMBERSHIP (NO PRICING) ================= -->
+  <section id="programs" class="py-20 lg:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600">Membership & Programmes</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2">
+          Tailored Tracks for Solo Builders, Startups & Teams
+        </h2>
+        <p class="text-slate-600 mt-3 text-base">
+          Choose the workspace or incubation track that fits your stage—every track grants community access across both Lagos and Abuja campuses.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 mt-14">
+        <!-- Track 1 -->
+        <div class="rounded-3xl bg-white p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-slate-100 text-slate-700">
+              Flexible Access
+            </span>
+            <h3 class="font-display font-bold text-2xl text-slate-900 mt-3">Co-Working Flex Pass</h3>
+            <p class="text-slate-500 text-sm mt-2">
+              Ideal for remote engineers, freelancers, and visiting founders needing reliable infrastructure in Lagos or Abuja.
+            </p>
+
+            <ul class="mt-7 space-y-3.5 text-sm text-slate-600 border-t border-slate-100 pt-6">
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> Hot-desk access in Lagos and Abuja</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> 24/7 uninterrupted power & 1Gbps Wi-Fi</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> Complimentary coffee & lounge access</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> Weekly Friday Founder Mixers</li>
+            </ul>
+          </div>
+
+          <a
+            href="#contact"
+            class="mt-8 w-full text-center py-3.5 rounded-xl border border-slate-300 hover:border-slate-900 text-slate-900 font-bold text-sm transition-colors"
+          >
+            Apply for Flex Access
+          </a>
+        </div>
+
+        <!-- Track 2 (Featured) -->
+        <div class="rounded-3xl bg-brand-dark text-white p-8 border-2 border-emerald-400 shadow-2xl relative flex flex-col justify-between">
+          <span class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-emerald-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider">
+            Flagship Track
+          </span>
+
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-emerald-400/15 text-emerald-300">
+              Cohort Application
+            </span>
+            <h3 class="font-display font-bold text-2xl text-white mt-3">Venture Incubation Studio</h3>
+            <p class="text-slate-400 text-sm mt-2">
+              A 16-week hands-on accelerator for early-stage startups building high-growth technology products for Africa.
+            </p>
+
+            <ul class="mt-7 space-y-3.5 text-sm text-slate-300 border-t border-white/10 pt-6">
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 4 dedicated team desks in Lagos or Abuja</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> AWS, GCP & Stripe partner cloud credits</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> 1-on-1 product, growth & legal advisory</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i> Direct pitch slot at Harmony Demo Day</li>
+            </ul>
+          </div>
+
+          <a
+            href="#contact"
+            class="mt-8 w-full text-center py-3.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-colors"
+          >
+            Apply for Incubation
+          </a>
+        </div>
+
+        <!-- Track 3 -->
+        <div class="rounded-3xl bg-white p-8 border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700">
+              Private Suite
+            </span>
+            <h3 class="font-display font-bold text-2xl text-slate-900 mt-3">Enterprise Team Office</h3>
+            <p class="text-slate-500 text-sm mt-2">
+              Private, branded glass-walled offices for scaling engineering teams, innovation labs, and corporate ventures.
+            </p>
+
+            <ul class="mt-7 space-y-3.5 text-sm text-slate-600 border-t border-slate-100 pt-6">
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> Private lockable suite for 6–25 team members</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> Priority boardroom & podcast studio booking</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> Custom corporate address & mail handling</li>
+              <li class="flex items-center gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-500 shrink-0"></i> Talent pipeline from Harmony Tech Academy</li>
+            </ul>
+          </div>
+
+          <a
+            href="#contact"
+            class="mt-8 w-full text-center py-3.5 rounded-xl border border-slate-300 hover:border-slate-900 text-slate-900 font-bold text-sm transition-colors"
+          >
+            Request Workspace Brochure
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOCATIONS & FORMSPREE CONTACT SECTION ================= -->
+  <section id="contact" class="py-20 lg:py-28 bg-white border-t border-slate-200/80">
+    <div id="locations" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+
+        <!-- Left Column: Lagos & Abuja Campuses -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-emerald-600">Connect With Us</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2">
+              Visit Our Campuses in Lagos & Abuja
+            </h2>
+            <p class="text-slate-600 mt-3 text-base leading-relaxed">
+              Whether you are applying for startup incubation, booking a co-working tour, or proposing an ecosystem partnership, our community managers respond within 24 hours.
+            </p>
+          </div>
+
+          <!-- Campus 1: Lagos -->
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">Lagos Campus</span>
+              <span class="text-xs font-medium text-slate-500">Mon – Sat • 8:00 AM – 8:00 PM</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900">Lagos Annex</h3>
+            <p class="text-sm text-slate-600 flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+              <span>Lagos State, Nigeria</span>
+            </p>
+            <p class="text-sm text-slate-600 flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-emerald-600 shrink-0"></i>
+              <span>+234 (0) 809 999 1699</span>
+            </p>
+          </div>
+
+          <!-- Campus 2: Abuja -->
+          <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800">Abuja Campus</span>
+              <span class="text-xs font-medium text-slate-500">Mon – Sat • 8:00 AM – 8:00 PM</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-slate-900">Abuja Innovation Center</h3>
+            <p class="text-sm text-slate-600 flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+              <span>Abuja FCT, Nigeria</span>
+            </p>
+            <p class="text-sm text-slate-600 flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-amber-600 shrink-0"></i>
+              <span>+234 (0) 809 999 1699</span>
+            </p>
+          </div>
+
+          <!-- Direct Email -->
+          <div class="flex items-center gap-3 text-sm text-slate-600 pt-1">
+            <div class="w-10 h-10 rounded-xl bg-slate-900 text-emerald-400 flex items-center justify-center shrink-0">
+              <i data-lucide="mail" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="block text-xs text-slate-400 uppercase font-semibold">General & Press Inquiries</span>
+              <a href="mailto:harmonyinnovationhub.gmail.com" class="font-semibold text-slate-900 hover:text-emerald-600">
+                harmonyinnovationhub.gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Formspree Contact Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-3xl bg-slate-950 text-white p-7 sm:p-10 shadow-2xl border border-slate-800">
+            <div class="mb-7">
+              <h3 class="font-display font-bold text-2xl text-white">Send a Message or Book a Tour</h3>
+              <p class="text-slate-400 text-sm mt-1">
+                Powered by <span class="text-emerald-400 font-semibold">HarmonyHub</span> - fill in your details below and our Lagos or Abuja desk will get right back to you.
+              </p>
+            </div>
+
+            <!-- Formspree Form -->
+            <form
+              id="harmony-contact-form"
+              action="https://formspree.io/f/xoedbqzq"
+              method="POST"
+              class="space-y-5"
+            >
+              <!-- Hidden Subject for Formspree Email Routing -->
+              <input type="hidden" name="_subject" value="New Inquiry — Harmony Innovation Hub (Lagos & Abuja)" />
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="full-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Full Name *
+                  </label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="name"
+                    required
+                    placeholder="e.g. Amina Balogun"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20 transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Work or Personal Email *
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="amina@company.ng"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20 transition-all"
+                  />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Phone / WhatsApp Number
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="+234 800 000 0000"
+                    class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20 transition-all"
+                  />
+                </div>
+
+                <div>
+                  <label for="hub-location" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Preferred Hub Location *
+                  </label>
+                  <select
+                    id="hub-location"
+                    name="preferred_hub"
+                    required
+                    class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-white/15 text-white text-sm focus:outline-none focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20 transition-all"
+                  >
+                    <option value="Lagos Campus (Yaba / VI)">Lagos Campus</option>
+                    <option value="Abuja Campus (Wuse II)">Abuja Campus</option>
+                    <option value="Dual-City Access (Lagos & Abuja)">Dual-City Access (Lagos & Abuja)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="inquiry-type" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Area of Interest *
+                </label>
+                <select
+                  id="inquiry-type"
+                  name="inquiry_type"
+                  required
+                  class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-white/15 text-white text-sm focus:outline-none focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20 transition-all"
+                >
+                  <option value="Startup Incubation Application">Startup Incubation Application</option>
+                  <option value="Co-Working Space / Private Office Tour">Co-Working Space / Private Office Tour</option>
+                  <option value="Harmony Tech Academy / Training">Harmony Tech Academy / Training</option>
+                  <option value="Investor / Corporate Partnership">Investor / Corporate Partnership</option>
+                  <option value="Event Space & Hackathon Booking">Event Space & Hackathon Booking</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Tell Us About Your Startup or Request *
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Share a brief overview of your project, team size, or preferred date for a campus visit..."
+                  class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20 transition-all"
+                ></textarea>
+              </div>
+
+              <!-- Status Notification Banner -->
+              <div id="form-status" class="hidden rounded-xl p-4 text-sm font-medium"></div>
+
+              <button
+                type="submit"
+                id="submit-btn"
+                class="w-full py-4 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold text-sm sm:text-base shadow-xl shadow-emerald-500/20 transition-all flex items-center justify-center gap-2"
+              >
+                <span>Submit Inquiry</span>
+                <i data-lucide="send" class="w-4 h-4"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-brand-dark text-slate-400 py-14 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-white-400 flex items-center justify-center text-slate-950 font-extrabold">
+              <img src="logo.png" alt="">
+            </div>
+            <span class="font-display font-extrabold text-lg text-white">HARMONY INNOVATION HUB</span>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+            Empowering the next generation of African tech founders, digital talent, and scalable startups across Lagos and Abuja.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#about" class="hover:text-emerald-400 transition-colors">Ecosystem Pillars</a></li>
+            <li><a href="#startups" class="hover:text-emerald-400 transition-colors">Startup Showcase</a></li>
+            <li><a href="#programs" class="hover:text-emerald-400 transition-colors">Programmes</a></li>
+            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Book a Tour</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Campuses</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>Lagos Island</li>
+            <li>Mainland, Lagos</li>
+            <li>Abuja FCT</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© <span id="year"></span> Harmony Innovation Hub Nigeria. All rights reserved.</p>
+        <p>Lagos • Abuja</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= STARTUP LANDING PAGE PREVIEW MODAL ================= -->
+  <div
+    id="preview-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-md p-4 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="bg-slate-900 border border-white/15 rounded-3xl w-full max-w-5xl overflow-hidden shadow-2xl animate-modal">
+      <!-- Top Browser Header -->
+      <div class="px-5 py-3.5 bg-slate-950 border-b border-white/10 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+          <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+          <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+          <span id="modal-url" class="ml-2 px-3 py-1 rounded-lg bg-white/5 text-xs font-mono text-slate-300">
+            https://aiq.ng
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <!-- Toggle Interactive UI vs Live Iframe -->
+          <div class="inline-flex rounded-xl bg-white/5 p-1 border border-white/10 text-xs">
+            <button
+              id="btn-mode-ui"
+              onclick="switchPreviewMode('ui')"
+              class="px-3 py-1 rounded-lg font-semibold bg-emerald-400 text-slate-950 transition-colors"
+            >
+              Landing Preview
+            </button>
+            <button
+              id="btn-mode-live"
+              onclick="switchPreviewMode('live')"
+              class="px-3 py-1 rounded-lg font-semibold text-slate-300 hover:text-white transition-colors"
+            >
+              Live Website Embed
+            </button>
+          </div>
+
+          <a
+            id="modal-visit-link"
+            href="https://aiq.ng"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors"
+          >
+            Open Site <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+
+          <button
+            onclick="closePreviewModal()"
+            class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors"
+            aria-label="Close Preview"
+          >
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Landing Page Content Area -->
+      <div id="modal-body" class="max-h-[78vh] overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- ================= INTERACTIVE SCRIPTS ================= -->
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Dynamic footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking a link
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Startup City Filter Logic
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const startupCards = document.querySelectorAll('.startup-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-emerald-400', 'text-slate-950');
+          b.classList.add('text-slate-300');
+        });
+        btn.classList.add('bg-emerald-400', 'text-slate-950');
+        btn.classList.remove('text-slate-300');
+
+        const filter = btn.getAttribute('data-filter');
+        startupCards.forEach((card) => {
+          const city = card.getAttribute('data-city');
+          if (filter === 'all' || city === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Startup Landing Page Preview Data
+    const startupPreviews = {
+      aiq: {
+        url: 'https://aiq.ng',
+        gradient: 'from-[#061826] via-[#0B2838] to-[#081326]',
+        accent: 'bg-cyan-400 text-slate-950',
+        badgeText: 'text-cyan-300',
+        name: 'AIQ.ng',
+        navItems: ['Solutions', 'Enterprise AI', 'Case Studies', 'Developers'],
+        cta: 'Book AI Demo',
+        tagline: 'Lagos Hub • Artificial Intelligence & Automation',
+        headline: 'Intelligent AI Solutions Built for African Businesses.',
+        subtext:
+          'AIQ empowers Nigerian enterprises with custom conversational AI agents, workflow automation, and predictive intelligence that drive measurable efficiency.',
+        stats: [
+          { label: 'Response Speed', value: '< 120ms' },
+          { label: 'Automation', value: '24/7 AI Agents' },
+          { label: 'Deployment', value: 'Cloud & On-Prem' },
+        ],
+        features: [
+          {
+            title: 'Custom Enterprise Copilots',
+            desc: 'Train secure AI assistants on your internal SOPs, customer support logs, and financial records.',
+          },
+          {
+            title: 'Automated Customer Operations',
+            desc: 'Resolve customer inquiries seamlessly across WhatsApp, web chat, and voice channels.',
+          },
+          {
+            title: 'Data & Decision Intelligence',
+            desc: 'Turn raw operational data into real-time executive insights and automated alerts.',
+          },
+        ],
+      },
+      houseafrica: {
+        url: 'https://houseafrica.io',
+        gradient: 'from-[#06241B] via-[#0B3B2E] to-[#081C24]',
+        accent: 'bg-emerald-400 text-slate-950',
+        badgeText: 'text-emerald-300',
+        name: 'HouseAfrica',
+        navItems: ['Syte', 'Mortgages', 'Developers', 'Verify Property'],
+        cta: 'Verify a Property',
+        tagline: 'Lagos Hub • Blockchain PropTech & Digital Mortgages',
+        headline: 'Eliminating Real Estate Fraud Across Africa.',
+        subtext:
+          'HouseAfrica digitizes land registries, verifies property titles on the blockchain, and connects homebuyers to trusted mortgage lenders.',
+        stats: [
+          { label: 'Properties Verified', value: '120,000+' },
+          { label: 'Partner Banks', value: '45+ Lenders' },
+          { label: 'Title Security', value: 'Blockchain-Backed' },
+        ],
+        features: [
+          {
+            title: 'Digital Land & Title Registry',
+            desc: 'Verify ownership history, survey coordinates, and government approvals before committing funds.',
+          },
+          {
+            title: 'Automated Property Valuation',
+            desc: 'Instant data-driven property appraisals for mortgage underwriting and real estate investment.',
+          },
+          {
+            title: 'Seamless Mortgage Origination',
+            desc: 'Connect verified estates directly to primary mortgage banks for faster home financing.',
+          },
+        ],
+      },
+      sytemap: {
+        url: 'https://sytemap.com',
+        gradient: 'from-[#231906] via-[#3A280B] to-[#1A1308]',
+        accent: 'bg-amber-400 text-slate-950',
+        badgeText: 'text-amber-300',
+        name: 'Sytemap',
+        navItems: ['Explore Estates', 'For Developers', 'GPS Allocation', 'About'],
+        cta: 'View Live Maps',
+        tagline: 'Abuja Hub • Geospatial Estate Mapping & Land Sales',
+        headline: 'Buy & Allocate Verified Land Plots with Satellite Precision.',
+        subtext:
+          'Sytemap turns estate masterplans into interactive digital maps so buyers in Nigeria and the diaspora can inspect and secure plots transparently.',
+        stats: [
+          { label: 'Estates Digitized', value: '250+ Estates' },
+          { label: 'Plot Allocation', value: 'Instant Digital' },
+          { label: 'Buyer Trust', value: 'Zero Double-Sales' },
+        ],
+        features: [
+          {
+            title: 'Interactive Satellite Plot Maps',
+            desc: 'Zoom into individual plots, check availability in real time, and view surrounding landmarks.',
+          },
+          {
+            title: 'Automated Plot Allocation',
+            desc: 'Eliminate duplicate allocations with instant digital receipts and GPS-tagged plot reservations.',
+          },
+          {
+            title: 'Diaspora-Friendly Buying',
+            desc: 'Purchase verified land from anywhere in the world with full visibility into estate progress.',
+          },
+        ],
+      },
+      ruralfarmershub: {
+        url: 'https://ruralfarmershub.com',
+        gradient: 'from-[#122607] via-[#1E3B0E] to-[#0E1E0B]',
+        accent: 'bg-lime-400 text-slate-950',
+        badgeText: 'text-lime-300',
+        name: 'Rural Farmers Hub',
+        navItems: ['Capture App', 'Satellite Advisory', 'Impact', 'Partners'],
+        cta: 'Partner With Us',
+        tagline: 'Abuja Hub • Satellite Precision Agriculture',
+        headline: 'Data-Driven Farming Advisory for Smallholder Prosperity.',
+        subtext:
+          'Rural Farmers Hub combines satellite remote sensing and agronomic intelligence to deliver timely crop, soil, and weather guidance to rural farmers.',
+        stats: [
+          { label: 'Farmers Served', value: '180,000+' },
+          { label: 'Average Yield Lift', value: '+38% Harvest' },
+          { label: 'Delivery Channels', value: 'SMS, USSD & App' },
+        ],
+        features: [
+          {
+            title: 'Satellite Crop Health Monitoring',
+            desc: 'Detect moisture stress, nutrient deficiencies, and pest risks early using multispectral imagery.',
+          },
+          {
+            title: 'Offline-First SMS & USSD Guidance',
+            desc: 'Actionable fertilizer and planting schedules delivered in local languages without requiring internet.',
+          },
+          {
+            title: 'Agri-Finance & Input Linkages',
+            desc: 'De-risk smallholder lending with verified farm boundary mapping and yield forecasts.',
+          },
+        ],
+      },
+      amanhmo: {
+        url: 'https://amanhmo.com',
+        gradient: 'from-[#260916] via-[#3A1023] to-[#1A0B1B]',
+        accent: 'bg-rose-400 text-slate-950',
+        badgeText: 'text-rose-300',
+        name: 'Aman HMO',
+        navItems: ['Health Plans', 'Hospital Network', 'Corporate Care', 'Member Portal'],
+        cta: 'Explore Plans',
+        tagline: 'Abuja Hub • Digital Health Insurance & Care Management',
+        headline: 'Reliable, Technology-Driven Healthcare Coverage for Everyone.',
+        subtext:
+          'Aman HMO simplifies health insurance enrollment, hospital authorizations, and preventive care for individuals, families, and organizations across Nigeria.',
+        stats: [
+          { label: 'Partner Hospitals', value: '1,200+ Clinics' },
+          { label: 'Authorization', value: 'Rapid Digital' },
+          { label: 'Care Access', value: 'Nationwide' },
+        ],
+        features: [
+          {
+            title: 'Instant Digital Enrollment',
+            desc: 'Onboard individuals, families, or corporate teams in minutes with digital HMO ID cards.',
+          },
+          {
+            title: 'Wide Accredited Hospital Network',
+            desc: 'Access vetted primary and specialist healthcare providers across Abuja, Lagos, and all 36 states.',
+          },
+          {
+            title: '24/7 Telemedicine & Care Support',
+            desc: 'Speak with licensed doctors remotely and track medical authorizations seamlessly.',
+          },
+        ],
+      },
+    };
+
+    const modal = document.getElementById('preview-modal');
+    const modalBody = document.getElementById('modal-body');
+    const modalUrl = document.getElementById('modal-url');
+    const modalVisitLink = document.getElementById('modal-visit-link');
+    const btnModeUi = document.getElementById('btn-mode-ui');
+    const btnModeLive = document.getElementById('btn-mode-live');
+
+    let currentStartupKey = 'aiq';
+    let currentPreviewMode = 'ui';
+
+    function renderModalContent() {
+      const data = startupPreviews[currentStartupKey];
+      if (!data) return;
+
+      modalUrl.textContent = data.url;
+      modalVisitLink.href = data.url;
+
+      if (currentPreviewMode === 'live') {
+        btnModeLive.classList.add('bg-emerald-400', 'text-slate-950');
+        btnModeLive.classList.remove('text-slate-300');
+        btnModeUi.classList.remove('bg-emerald-400', 'text-slate-950');
+        btnModeUi.classList.add('text-slate-300');
+
+        modalBody.innerHTML = `
+          <div class="bg-slate-950 relative">
+            <div class="px-5 py-2.5 bg-amber-500/10 border-b border-amber-500/20 text-xs text-amber-200 flex flex-wrap items-center justify-between gap-2">
+              <span>Live embed of <strong>${data.url}</strong>. If a site blocks framing via security headers, click <strong>Open Site</strong> in the top right.</span>
+              <a href="${data.url}" target="_blank" rel="noopener noreferrer" class="underline font-bold text-amber-300">Open in New Tab →</a>
+            </div>
+            <iframe
+              src="${data.url}"
+              title="${data.name} Live Website"
+              class="w-full h-[68vh] bg-white"
+              loading="lazy"
+            ></iframe>
+          </div>
+        `;
+        return;
+      }
+
+      btnModeUi.classList.add('bg-emerald-400', 'text-slate-950');
+      btnModeUi.classList.remove('text-slate-300');
+      btnModeLive.classList.remove('bg-emerald-400', 'text-slate-950');
+      btnModeLive.classList.add('text-slate-300');
+
+      modalBody.innerHTML = `
+        <div class="bg-gradient-to-br ${data.gradient} text-white p-6 sm:p-10">
+          <!-- Simulated Startup Navbar -->
+          <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10">
+            <div class="font-display font-extrabold text-xl tracking-tight">${data.name}</div>
+            <div class="hidden sm:flex items-center gap-6 text-xs font-medium text-slate-300">
+              ${data.navItems.map((item) => `<span>${item}</span>`).join('')}
+            </div>
+            <a href="${data.url}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl text-xs font-bold ${data.accent} hover:opacity-90 transition-opacity">
+              ${data.cta}
+            </a>
+          </div>
+
+          <!-- Simulated Startup Hero -->
+          <div class="py-10 max-w-3xl">
+            <span class="text-xs font-bold uppercase tracking-widest ${data.badgeText}">${data.tagline}</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl mt-3 leading-tight">${data.headline}</h2>
+            <p class="text-slate-300 text-sm sm:text-base mt-4 leading-relaxed">${data.subtext}</p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="${data.url}" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl text-xs sm:text-sm font-bold ${data.accent}">
+                Visit ${data.name} →
+              </a>
+              <button onclick="switchPreviewMode('live')" class="px-6 py-3 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/15 border border-white/15">
+                Load Live Website Embed
+              </button>
+            </div>
+          </div>
+
+          <!-- Simulated Startup Metrics -->
+          <div class="grid sm:grid-cols-3 gap-4 py-6 border-y border-white/10">
+            ${data.stats
+              .map(
+                (stat) => `
+              <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+                <span class="text-xs text-slate-400 block">${stat.label}</span>
+                <span class="font-display font-extrabold text-xl text-white mt-1 block">${stat.value}</span>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+
+          <!-- Simulated Startup Feature Cards -->
+          <div class="grid sm:grid-cols-3 gap-5 pt-8">
+            ${data.features
+              .map(
+                (f) => `
+              <div class="p-5 rounded-2xl bg-slate-950/50 border border-white/10">
+                <h4 class="font-display font-bold text-base text-white">${f.title}</h4>
+                <p class="text-xs text-slate-300 mt-2 leading-relaxed">${f.desc}</p>
+              </div>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function openPreviewModal(key) {
+      if (!startupPreviews[key]) return;
+      currentStartupKey = key;
+      currentPreviewMode = 'ui';
+      renderModalContent();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    }
+
+    function switchPreviewMode(mode) {
+      currentPreviewMode = mode;
+      renderModalContent();
+      lucide.createIcons();
+    }
+
+    function closePreviewModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modal on outside click or Escape key
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closePreviewModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closePreviewModal();
+      }
+    });
+
+    // Formspree AJAX Submission Handler
+    const contactForm = document.getElementById('harmony-contact-form');
+    const formStatus = document.getElementById('form-status');
+    const submitBtn = document.getElementById('submit-btn');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const actionUrl = contactForm.getAttribute('action');
+
+      // Helpful feedback if placeholder Formspree ID hasn't been swapped yet
+      if (actionUrl.includes('your-form-id')) {
+        formStatus.className =
+          'rounded-xl p-4 text-sm font-medium bg-amber-500/15 border border-amber-500/30 text-amber-200 block';
+        formStatus.innerHTML =
+          '<strong>Formspree Ready:</strong> Replace <code>your-form-id</code> in the form <code>action</code> attribute with your live Formspree endpoint ID to activate instant email delivery.';
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Sending Inquiry...</span>';
+
+      try {
+        const response = await fetch(actionUrl, {
+          method: 'POST',
+          body: new FormData(contactForm),
+          headers: { Accept: 'application/json' },
+        });
+
+        if (response.ok) {
+          formStatus.className =
+            'rounded-xl p-4 text-sm font-medium bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 block';
+          formStatus.textContent =
+            'Thank you! Your inquiry has been received by the Harmony Innovation Hub team. We will contact you shortly.';
+          contactForm.reset();
+        } else {
+          throw new Error('Submission failed');
+        }
+      } catch (error) {
+        formStatus.className =
+          'rounded-xl p-4 text-sm font-medium bg-rose-500/15 border border-rose-500/30 text-rose-300 block';
+        formStatus.textContent =
+          'Oops! There was a problem submitting your form. Please try again or email harmonyinnovationhub.gmail.com';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>Submit Inquiry</span> <i data-lucide="send" class="w-4 h-4"></i>';
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>

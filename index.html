@@ -1189,46 +1189,77 @@
   </section>
 
   <!--FOOTER-->
-  <footer class="bg-brand-dark text-slate-400 py-14 border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-white/10">
-        <div class="md:col-span-2 space-y-4">
-          <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-xl bg-white-400 flex items-center justify-center text-slate-950 font-extrabold">
-              <img src="logo.png" alt="">
-            </div>
-            <span class="font-display font-extrabold text-lg text-white">HARMONY INNOVATION HUB</span>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-4 gap-10 pb-10 border-b border-white/10">
+      <div class="md:col-span-2 space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-xl bg-black/10 flex items-center justify-center text-slate-950 font-extrabold overflow-hidden">
+            <img src="logo.png" alt="Harmony Innovation Hub Logo" class="w-full h-full object-contain" />
           </div>
-          <p class="text-sm text-slate-400 max-w-md leading-relaxed">
-            Empowering the next generation of African tech founders, digital talent, and scalable startups across Lagos and Abuja.
-          </p>
+          <span class="font-display font-extrabold text-lg text-black">HARMONY INNOVATION HUB</span>
         </div>
+        <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+          Empowering the next generation of African tech founders, digital talent, and scalable startups across Lagos and Abuja.
+        </p>
 
-        <div>
-          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="#about" class="hover:text-emerald-400 transition-colors">Ecosystem Pillars</a></li>
-            <li><a href="#startups" class="hover:text-emerald-400 transition-colors">Startup Showcase</a></li>
-            <li><a href="#programs" class="hover:text-emerald-400 transition-colors">Programmes</a></li>
-            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Book a Tour</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Campuses</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li>Lagos Island</li>
-            <li>Mainland, Lagos</li>
-            <li>Abuja FCT</li>
-          </ul>
+        <!-- Newsletter Subscription Form -->
+        <div class="pt-2 max-w-md">
+          <label for="newsletter-email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+            Subscribe to Our Newsletter
+          </label>
+          <form
+            id="newsletter-form"
+            action="https://formspree.io/f/xoedbqzq"
+            method="POST"
+            class="flex flex-col sm:flex-row gap-2.5"
+          >
+            <input type="hidden" name="_subject" value="New Newsletter Subscriber — Harmony Innovation Hub" />
+            <input type="hidden" name="subscription_source" value="Footer Newsletter" />
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              required
+              placeholder="Enter your email address"
+              class="flex-1 px-4 py-2.5 rounded-xl bg-white/5 border border-white/15 text-black placeholder-slate-500 text-sm focus:outline-none focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20 transition-all"
+            />
+            <button
+              type="submit"
+              id="newsletter-btn"
+              class="px-5 py-2.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-all shrink-0 cursor-pointer"
+            >
+              Subscribe
+            </button>
+          </form>
+          <p id="newsletter-status" class="hidden mt-2 text-xs font-medium"></p>
         </div>
       </div>
 
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-        <p>© <span id="year"></span> Harmony Innovation Hub Nigeria. All rights reserved.</p>
-        <p>Lagos • Abuja</p>
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#about" class="hover:text-emerald-400 transition-colors">Ecosystem Pillars</a></li>
+          <li><a href="#startups" class="hover:text-emerald-400 transition-colors">Startup Showcase</a></li>
+          <li><a href="#programs" class="hover:text-emerald-400 transition-colors">Programmes</a></li>
+          <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Book a Tour</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display font-bold text-white text-sm uppercase tracking-wider mb-4">Campuses</h4>
+        <ul class="space-y-2.5 text-sm">
+          <li>Lagos Island</li>
+          <li>Mainland, Lagos</li>
+          <li>Abuja FCT</li>
+        </ul>
       </div>
     </div>
+
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>© <span id="year"></span> Harmony Innovation Hub Nigeria. All rights reserved.</p>
+      <p>Lagos • Abuja</p>
+    </div>
+  </div>
   </footer>
 
   <!--STARTUP LANDING PAGE PREVIEW MODAL-->
@@ -1296,6 +1327,42 @@
 
   <!--INTERACTIVE SCRIPTS-->
   <script>
+    const newsletterForm = document.getElementById('newsletter-form');
+  const newsletterEmail = document.getElementById('newsletter-email');
+  const newsletterBtn = document.getElementById('newsletter-btn');
+  const newsletterStatus = document.getElementById('newsletter-status');
+
+  if (newsletterForm) {
+    newsletterForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      newsletterBtn.disabled = true;
+      newsletterBtn.textContent = 'Subscribing...';
+      newsletterStatus.className = 'hidden mt-2 text-xs font-medium';
+
+      try {
+        const response = await fetch(newsletterForm.getAttribute('action'), {
+          method: 'POST',
+          body: new FormData(newsletterForm),
+          headers: { Accept: 'application/json' },
+        });
+
+        if (response.ok) {
+          newsletterStatus.className = 'mt-2 text-xs font-medium text-emerald-400 block';
+          newsletterStatus.textContent = 'You are subscribed! Watch your inbox for updates from Harmony Innovation Hub.';
+          newsletterEmail.value = '';
+        } else {
+          throw new Error('Subscription failed');
+        }
+      } catch (err) {
+        newsletterStatus.className = 'mt-2 text-xs font-medium text-rose-400 block';
+        newsletterStatus.textContent = 'Could not subscribe right now. Please try again shortly.';
+      } finally {
+        newsletterBtn.disabled = false;
+        newsletterBtn.textContent = 'Subscribe';
+      }
+    });
+  }
     // Initialize Lucide icons
     lucide.createIcons();
 
